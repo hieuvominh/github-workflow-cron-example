@@ -7,9 +7,6 @@ on:
         description: Optional RSS or Atom override
         required: false
         default: ""
-  schedule:
-    - cron: "0 5,13,21 * * *"
-      timezone: "Asia/Bangkok"
 
 permissions:
   contents: read
